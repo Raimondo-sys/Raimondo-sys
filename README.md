@@ -34,7 +34,7 @@ Prototype of a MedicalData Service API built on the 5G Network Exposure Function
 |---|---|---|
 | Penetration testing | LLM agents for security | Cloud-native architectures |
 | Secure cloud & Kubernetes | Adversarial machine learning | Blockchain & smart contracts |
-| Threat modeling & risk analysis | Malware detection & explainability (SHAP) | Web development |
+| Security governance & risk analysis | Malware detection & explainability (SHAP) | Web development |
 | Applied cryptography | Deep learning & computer vision | Simulated networks (GNS3, Packet Tracer) |
 
 ## Selected projects
@@ -60,6 +60,10 @@ Decentralized governance for logging security policies on an EVM proof-of-author
 **Penetration test of a Linux and Active Directory network** *(report kept private)*
 Team engagement on an isolated university lab: four machines compromised, up to the Domain Controller, through SQL injection, local file inclusion and Kerberos delegation abuse, followed by a report with remediation steps.
 `Nmap` `Burp Suite` `BloodHound` `Impacket`
+
+**Cybersecurity governance and risk assessment** *(report kept private)*
+Team assessment of a simulated bank infrastructure: governance model, threat modeling, business impact analysis and gap analysis against ISO/IEC 27005 and NIS2, followed by a remediation roadmap and a Zero Trust network redesign.
+`ISO/IEC 27005` `NIS2` `NIST SP 800-207` `MITRE ATT&CK`
 
 ### Machine learning
 
