@@ -7,6 +7,7 @@
 *I design secure systems, study how they can be attacked, and turn ideas into working products.*
 
 <a href="https://www.linkedin.com/in/raimondo-rigione-pisone/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://raimondo-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10221a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="mailto:raimondorigionepisone@gmail.com"><img src="https://img.shields.io/badge/Email-1f4d3a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://coursera.org/verify/professional-cert/Z8NOVBIG93GZ"><img src="https://img.shields.io/badge/Google_AI-Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Professional Certificate"></a>
 
@@ -82,6 +83,10 @@ Penetration Testing and Ethical Hacking · Systems and Networks Security · Secu
 
 **Google AI Professional Certificate** — Google, via Coursera · 2026 · [Verify](https://coursera.org/verify/professional-cert/Z8NOVBIG93GZ)
 Eight-course program on applying AI to research, data analysis, content creation, app building and deployment.
+
+## Hands-on practice
+
+Labs and machines on **TryHackMe** and **Hack The Box**, plus virtual machines on VirtualBox and simulated networks with GNS3 and Cisco Packet Tracer.
 
 ## Tech stack
 
