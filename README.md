@@ -58,13 +58,13 @@ Verifiable Credentials with RSA-PSS signatures, Merkle-tree selective disclosure
 Decentralized governance for logging security policies on an EVM proof-of-authority network, with self-sovereign identities, hybrid encryption and IPFS storage.
 `Solidity` `Hardhat` `TypeScript` `React`
 
-**Penetration test of a Linux and Active Directory network** *(report kept private)*
+**[penetration-test-case-study](https://github.com/Raimondo-sys/penetration-test-case-study)**
 Team engagement on an isolated university lab: four machines compromised, up to the Domain Controller, through SQL injection, local file inclusion and Kerberos delegation abuse, followed by a report with remediation steps.
 `Nmap` `Burp Suite` `BloodHound` `Impacket`
 
-**Cybersecurity governance and risk assessment** *(report kept private)*
-Team assessment of a simulated bank infrastructure: governance model, threat modeling, business impact analysis and gap analysis against ISO/IEC 27005 and NIS2, followed by a remediation roadmap and a Zero Trust network redesign.
-`ISO/IEC 27005` `NIS2` `NIST SP 800-207` `MITRE ATT&CK`
+**[security-governance-case-study](https://github.com/Raimondo-sys/security-governance-case-study)**
+Team assessment of a simulated bank infrastructure: governance model, ISO/IEC 27005 risk analysis, business impact analysis and gap analysis against NIST SP 800-53 and CIS Controls, followed by a remediation roadmap and a Zero Trust network redesign.
+`ISO/IEC 27005` `NIST SP 800-53` `NIST SP 800-207` `MITRE ATT&CK`
 
 ### Machine learning
 
